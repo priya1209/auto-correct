@@ -1,0 +1,1 @@
+"""Autocorrect FastAPI application package."""
